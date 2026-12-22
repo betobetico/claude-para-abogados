@@ -33,6 +33,7 @@ Conectores incluidos en el `.mcp.json` por defecto de cada plugin:
 | **OEPM** (marcas/patentes) | propiedad-intelectual |
 | **LexNET** (notificaciones judiciales) | procesal, clinica-juridica |
 | **AEAT** (calendario fiscal) | fiscal, startups |
+| **Quiero Licitar** (licitaciones públicas, requiere cuenta de pago) | administrativo |
 
 Consulta el `.mcp.json` de cada directorio de plugin para la lista completa.
 
