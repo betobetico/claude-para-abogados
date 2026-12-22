@@ -1,1 +1,8 @@
-{}
+{
+  "mcpServers": {
+    "quiero-licitar": {
+      "type": "http",
+      "url": "https://quierolicitar.com/mcp"
+    }
+  }
+}

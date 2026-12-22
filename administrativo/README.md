@@ -10,6 +10,14 @@ Este módulo asiste en derecho administrativo general: procedimientos ante la Ad
 | Contratación pública | `/contratacion` | Asiste en la preparación y revisión de documentación para licitaciones públicas (pliegos, ofertas, DEUC) |
 | Contencioso | `/contencioso` | Prepara borradores de recursos contencioso-administrativos y analiza actos impugnables |
 
+## Conectores
+
+| Conector | Qué aporta | Acceso |
+|----------|------------|--------|
+| [Quiero Licitar](https://quierolicitar.com/conectar) | Busca licitaciones públicas abiertas en España y devuelve la ficha, la solvencia exigida y el análisis del pliego, con enlace a la fuente oficial | OAuth. Requiere una cuenta de pago de Quiero Licitar |
+
+Sin conectar, `/contratacion` funciona igual con los pliegos que adjuntes.
+
 ## Primeros pasos
 
 1. Ejecuta la entrevista inicial del proyecto para configurar tu perfil y preferencias.
